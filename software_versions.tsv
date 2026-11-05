@@ -1,0 +1,20 @@
+Software	Version	Environment/Source	Additional provenance
+Bactopia	4.1.0	bactopia	
+Nextflow	26.04.6	bactopia	
+CheckM2	1.1.0	Bactopia-managed environment	
+AMRFinderPlus	4.2.7	Bactopia-managed environment	
+ECTyper	2.0.0	Bactopia-managed environment	
+FastANI	1.34	Bactopia-managed environment	
+IQ-TREE	3.1.3	Bactopia-managed environment	
+MLST	2.35.0	Bactopia-managed environment	
+Panaroo	1.8.0	Bactopia-managed environment	
+Prokka	1.15.6	Bactopia-managed environment	
+IntegronFinder	2.0.6	integronfinder	Python 3.15.0
+MOB-suite / mob_recon	3.1.9	mobsuite	Python 3.11.9
+VirulenceFinder	git commit 2ca7efcbc9a92b5cc4c0e1c8bb4e4b50b2bbc6fc	~/THESIS_WGS/tools/virulencefinder	Python 3.11.17; database virulence_ecoli; minimum coverage 0.6; minimum identity 0.9
+VirulenceFinder database	2.1.0	~/THESIS_WGS/tools/virulencefinder_db	git commit 065b8d1ea87d1a3373f494833805136a9fb6141e
+R	4.5.3	r-phylo	
+Python	3.12.16	wgs-viz	downstream analysis and visualization
+pandas	3.1.0	wgs-viz	
+SciPy	1.18.1	wgs-viz	
+Matplotlib	3.11.2	wgs-viz	
