@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Virtual environments
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+conda-env/
+*.conda
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+nohup.out
+
+# Nextflow
+work/
+work_*/
+.nextflow/
+.nextflow.*
+.nextflow.log*
+trace*.txt
+timeline*.html
+report*.html
+dag*.html
+
+# Raw sequencing reads
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Genome sequence outputs
+*.fasta
+*.fasta.gz
+*.fa
+*.fa.gz
+*.fna
+*.fna.gz
+
+# Alignment files
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+
+# Variant files
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+
+# Genomics indices/intermediates
+*.mmi
+*.msh
+*.bt2
+*.bt2l
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+
+# Archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Generated result directories
+results/
+output/
+outputs/
