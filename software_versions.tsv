@@ -13,8 +13,14 @@ IntegronFinder	2.0.6	integronfinder	Python 3.15.0
 MOB-suite / mob_recon	3.1.9	mobsuite	Python 3.11.9
 VirulenceFinder	git commit 2ca7efcbc9a92b5cc4c0e1c8bb4e4b50b2bbc6fc	~/THESIS_WGS/tools/virulencefinder	Python 3.11.17; database virulence_ecoli; minimum coverage 0.6; minimum identity 0.9
 VirulenceFinder database	2.1.0	~/THESIS_WGS/tools/virulencefinder_db	git commit 065b8d1ea87d1a3373f494833805136a9fb6141e
-R	4.5.3	r-phylo	
+R	4.5.3	r-phylo cloud environment	phylogeny/downstream visualization environment
+R	4.5.2	Windows local final-analysis environment	final adjusted resistome and virulence models
 Python	3.12.16	wgs-viz	downstream analysis and visualization
 pandas	3.1.0	wgs-viz	
 SciPy	1.18.1	wgs-viz	
 Matplotlib	3.11.2	wgs-viz	
+R package MASS	bundled/installed with R	negative-binomial regression
+R package logistf	local final-analysis environment	Firth penalized logistic regression
+R package dplyr	local final-analysis environment	data manipulation
+R package readr	local final-analysis environment	TSV input/output
+R package tidyr	local final-analysis environment	shared-phylogroup data reshaping
