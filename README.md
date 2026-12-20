@@ -1,4 +1,4 @@
-# THESIS_WGS-scripts
+# Indonesian Escherichia coli Population Genomics
 
 Analysis scripts supporting the comparative whole-genome study of **189 human *Escherichia coli* isolates from Indonesia**, comprising **112 bloodstream/invasive** and **77 intestinal-carriage** isolates.
 
